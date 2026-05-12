@@ -1,3 +1,6 @@
+# Runtime
+queue/
+
 # Development directories
 notebooklm-py/
 .venv/

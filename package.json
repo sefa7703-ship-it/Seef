@@ -1,0 +1,11 @@
+{
+  "name": "notebooklm-bridge",
+  "version": "1.0.0",
+  "description": "Bridge between Claude Code and NotebookLM",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
